@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test: Module 3 “All the Things I like” (3 класс)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #2b6cb0;
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .task-card {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        }
+        .task-title {
+            font-weight: bold;
+            font-size: 1.15em;
+            color: #2c5282;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        .example {
+            background-color: #edf2f7;
+            padding: 10px;
+            border-left: 4px solid #4299e1;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        input[type="text"], select {
+            padding: 6px 10px;
+            border: 2px solid #cbd5e0;
+            border-radius: 5px;
+            font-size: 1em;
+            margin: 4px 0;
+            transition: 0.3s;
+        }
+        input[type="text"]:focus, select:focus {
+            border-color: #4299e1;
+            outline: none;
+        }
+        .long-input {
+            width: 85%;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 8px;
+        }
+        th {
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        @media (max-width: 600px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .long-input { width: 100%; }
+        }
+        .correct {
+            border-color: #48bb78 !important;
+            background-color: #f0fff4 !important;
+        }
+        .incorrect {
+            border-color: #f56565 !important;
+            background-color: #fff5f5 !important;
+        }
+        .btn-check {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #3182ce;
+            color: white;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn-check:hover {
+            background-color: #2b6cb0;
+        }
+        #result-box {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.3em;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .hint {
+            font-size: 0.85em;
+            color: #e53e3e;
+            display: block;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>MODULE 3 “All the Things I like”<br>TEST (3 класс)</h1>
+
+    <!-- Задание 1 -->
+    <div class="task-card">
+        <div class="task-title">1. Напиши перевод слова.</div>
+        <div class="grid-2">
+            <div>1. chicken — <input type="text" id="t1_1" placeholder="перевод"></div>
+            <div>6. вода — <input type="text" id="t1_6" placeholder="по-английски"></div>
+            <div>2. potatoes — <input type="text" id="t1_2" placeholder="перевод"></div>
+            <div>7. шоколад — <input type="text" id="t1_7" placeholder="по-английски"></div>
+            <div>3. carrot — <input type="text" id="t1_3" placeholder="перевод"></div>
+            <div>8. лимонад — <input type="text" id="t1_8" placeholder="по-английски"></div>
+            <div>4. sandwich — <input type="text" id="t1_4" placeholder="перевод"></div>
+            <div>9. рис — <input type="text" id="t1_9" placeholder="по-английски"></div>
+            <div>5. eggs — <input type="text" id="t1_5" placeholder="перевод"></div>
+            <div>10. печенье — <input type="text" id="t1_10" placeholder="по-английски"></div>
+        </div>
+    </div>
+
+    <!-- Задание 2 -->
+    <div class="task-card">
+        <div class="task-title">2. Напиши, какие из этих продуктов нравятся / не нравятся детям, пользуясь таблицей.</div>
+        <div class="example">
+            <strong>Образец:</strong> Ann likes meat and vegetables, but she doesn't like pizza and lemonade.
+        </div>
+        <table>
+            <tr>
+                <th>Имя</th>
+                <th>meat</th>
+                <th>pizza</th>
+                <th>vegetables</th>
+                <th>lemonade</th>
+            </tr>
+            <tr>
+                <td><strong>Ann</strong></td>
+                <td>✔</td>
+                <td>—</td>
+                <td>✔</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td><strong>Maksim</strong></td>
+                <td>—</td>
+                <td>✔</td>
+                <td>—</td>
+                <td>✔</td>
+            </tr>
+            <tr>
+                <td><strong>Sveta</strong></td>
+                <td>✔</td>
+                <td>✔</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+        </table>
+        <p><strong>Maksim</strong> <input type="text" id="t2_1" class="long-input" placeholder="likes ..., but he doesn't like ..."></p>
+        <p><strong>Sveta</strong> <input type="text" id="t2_2" class="long-input" placeholder="likes ..., but she doesn't like ..."></p>
+    </div>
+
+    <!-- Задание 3 -->
+    <div class="task-card">
+        <div class="task-title">3. Дай краткие ответы на вопросы.</div>
+        <div class="example">
+            <strong>Образец:</strong> Do you like biscuits? — Yes, I do. или No, I don’t.
+        </div>
+        <p>1. Do you like sausages? — Yes, <input type="text" id="t3_1" size="10">.</p>
+        <p>2. Do you like ice-cream? — No, <input type="text" id="t3_2" size="10">.</p>
+        <p>3. Do you like milk? — Yes, <input type="text" id="t3_3" size="10">.</p>
+        <p>4. Do you like rice? — No, <input type="text" id="t3_4" size="10">.</p>
+    </div>
+
+    <!-- Задание 4 -->
+    <div class="task-card">
+        <div class="task-title">4. Напиши имена детей.</div>
+        <table>
+            <tr>
+                <th>Simon</th>
+                <th>Sam</th>
+                <th>Rosie</th>
+                <th>Danny</th>
+                <th>Laura</th>
+                <th>Julie</th>
+            </tr>
+            <tr>
+                <td>пицца<br>кола</td>
+                <td>курица<br>рис</td>
+                <td>сосиски<br>картошка</td>
+                <td>курица<br>овощи</td>
+                <td>паста<br>чипсы</td>
+                <td>рис<br>яйца</td>
+            </tr>
+        </table>
+        <p>1) I like pizza and coke. — <strong>Simon</strong></p>
+        <p>2) I like chicken and rice. — <input type="text" id="t4_2" size="12"></p>
+        <p>3) I like rice and eggs. — <input type="text" id="t4_3" size="12"></p>
+        <p>4) I like sausages and potatoes. — <input type="text" id="t4_4" size="12"></p>
+        <p>5) I like pasta and chips. — <input type="text" id="t4_5" size="12"></p>
+        <p>6) I like chicken and vegetables. — <input type="text" id="t4_6" size="12"></p>
+    </div>
+
+    <!-- Задание 5 -->
+    <div class="task-card">
+        <div class="task-title">5. Прочитай и выбери правильное слово.</div>
+        <p>1. We haven't got 
+            <select id="t5_1">
+                <option value="">---</option>
+                <option value="some">some</option>
+                <option value="any">any</option>
+            </select> chips.
+        </p>
+        <p>2. Have you got 
+            <select id="t5_2">
+                <option value="">---</option>
+                <option value="some">some</option>
+                <option value="any">any</option>
+            </select> lemonade?
+        </p>
+        <p>3. I have got 
+            <select id="t5_3">
+                <option value="">---</option>
+                <option value="some">some</option>
+                <option value="any">any</option>
+            </select> chocolate.
+        </p>
+        <p>4. She hasn't got 
+            <select id="t5_4">
+                <option value="">---</option>
+                <option value="some">some</option>
+                <option value="any">any</option>
+            </select> bananas.
+        </p>
+    </div>
+
+    <button class="btn-check" onclick="checkTest()">Проверить тест</button>
+
+    <div id="result-box"></div>
+
+    <script>
+        function normalize(str) {
+            return str.toLowerCase()
+                      .replace(/’/g, "'")
+                      .replace(/[.,!?]/g, "")
+                      .replace(/\s+/g, " ")
+                      .trim();
+        }
+
+        function checkField(id, validAnswers) {
+            const el = document.getElementById(id);
+            const userVal = normalize(el.value);
+            
+            // Удаляем старую подсказку, если она есть
+            const nextEl = el.nextElementSibling;
+            if (nextEl && nextEl.classList.contains('hint')) {
+                nextEl.remove();
+            }
+
+            if (validAnswers.includes(userVal)) {
+                el.classList.remove('incorrect');
+                el.classList.add('correct');
+                return 1;
+            } else {
